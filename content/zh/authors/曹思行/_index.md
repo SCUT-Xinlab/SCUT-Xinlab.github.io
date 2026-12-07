@@ -15,7 +15,7 @@ role: 暨南大学深造
 
 # Organizations/Affiliations
 organizations:
-  - name: 华南理工大学视觉实验室
+  - name: 智能模型与视觉计算实验室
     url: ''
 
 # Short bio (displayed in user profile at end of posts)

@@ -2,13 +2,13 @@ main:
   - name: Home
     url: /
     weight: 10
-  - name: News
+  - name: News Highlights
     url: post
     weight: 20
-  - name: Publications
+  - name: Publications & Patents
     url: publication
     weight: 30
-  - name: People
+  - name: Lab Members
     url: people
     weight: 40
   - name: Contact

@@ -1,5 +1,5 @@
 ---
-title: News & Activities
+title: News Highlights
 
 # Listing view
 view: news

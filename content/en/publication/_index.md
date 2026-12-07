@@ -1,5 +1,5 @@
 ---
-title: Publications
+title: Publications & Patents
 
 # Listing view
 view: citation

@@ -1,5 +1,5 @@
 ---
-title: 新闻与活动
+title: 主要新闻
 
 # Listing view
 view: news

@@ -30,7 +30,7 @@ sections:
   
   - block: collection
     content:
-      title: '📣 最新消息'
+      title: '📣 主要新闻'
       subtitle:
       text:
       count: 4
@@ -69,7 +69,7 @@ sections:
 
   - block: collection
     content:
-      title: '📑 最新论文'
+      title: '📑 论文与专利'
       text: ""
       count: 4
       filters:

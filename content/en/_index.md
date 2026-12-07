@@ -29,7 +29,7 @@ sections:
   
   - block: collection
     content:
-      title: '📣 Latest News'
+      title: '📣 News Highlights'
       subtitle:
       text:
       count: 4
@@ -68,7 +68,7 @@ sections:
 
   - block: collection
     content:
-      title: '📑 Latest Publications'
+      title: '📑 Publications & Patents'
       text: ""
       count: 4
       filters:
