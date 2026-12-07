@@ -7,7 +7,7 @@ last_name: Zhang
 authors:
   - "Zhang, Xin"
 superuser: false
-role: Associate Professor · Principal Investigator
+role: Professor · PhD Supervisor · Principal Investigator
 organizations:
   - name: South China University of Technology
     url: https://www.scut.edu.cn/
@@ -31,7 +31,7 @@ user_groups:
 
 ## Biography
 
-Xin Zhang is a researcher at South China University of Technology. Her research interests include machine learning, computer vision, intelligent human-computer interaction, and brain imaging data processing. She received her bachelor's degree from Northwestern Polytechnical University and her master's and doctoral degrees from Oklahoma State University. From 2018 to 2020, she was a visiting scholar at the University of North Carolina at Chapel Hill, supported by the China Scholarship Council.
+Xin Zhang is a professor and PhD supervisor at South China University of Technology. Her research interests include machine learning, computer vision, intelligent human-computer interaction, and brain imaging data processing. She received her bachelor's degree from Northwestern Polytechnical University and her master's and doctoral degrees from Oklahoma State University. From 2018 to 2020, she was a visiting scholar at the University of North Carolina at Chapel Hill, supported by the China Scholarship Council.
 
 ## Research Projects
 
