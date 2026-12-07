@@ -1,0 +1,24 @@
+---
+title: "Attention-Based-Features-Fusion Emotion-Guided fNIRS Classification Network for Prenatal Depression Recognition"
+authors:
+  - "Yu, Sijin"
+  - "Li, Xuejiao"
+  - "Lei, Huirong"
+  - "Yao, Yingxue"
+  - "Chen, Zhaojin"
+  - "Zheng, Zicong"
+  - "Liang, Guodong"
+  - "Xing, Xiaofen"
+  - "Zhang, Xin"
+  - "Xu, Chengfang"
+date: "2024-10-01T00:00:00Z"
+publication_types: ["paper-conference"]
+publication: "In *International Workshop on PRedictive Intelligence In MEdicine (PRIME 2024)*"
+publication_short: "International Workshop on PRedictive Intelligence In MEdicine (PRIME 2024)"
+featured: false
+doi: "10.1007/978-3-031-74561-4_2"
+url_source: "https://doi.org/10.1007/978-3-031-74561-4_2"
+url_code: "https://github.com/SCUT-Xinlab/fNIRS-prenatal-depression"
+---
+
+[Publication record](https://doi.org/10.1007/978-3-031-74561-4_2)
