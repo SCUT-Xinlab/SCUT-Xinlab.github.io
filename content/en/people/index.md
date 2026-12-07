@@ -1,5 +1,5 @@
 ---
-title: People
+title: Lab Members
 date: 2022-10-24
 
 type: landing
@@ -7,12 +7,12 @@ type: landing
 sections:
   - block: people
     content:
-      title: Meet the Team
+      title: Lab Members
       # Choose which groups/teams of users to display.
       #   Edit `user_groups` in each user's profile to add them to one or more of these groups.
       user_groups:
-          - 正式成员
           - Principal Investigators
+          - 正式成员
           - Researchers
           - Grad Students
           - Administration

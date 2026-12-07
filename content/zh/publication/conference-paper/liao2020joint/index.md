@@ -11,7 +11,7 @@ authors:
 author_notes: []
 
 date: '2020-01-01T00:00:00Z'
-doi: '10.1007/978-3-031-43993-3_32'
+doi: '10.1007/978-3-030-59725-2_40'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2025-03-01T00:00:00Z'
@@ -27,7 +27,7 @@ publication_short: In *International Conference on Medical Image Computing and C
 featured: true
 
 # Custom links
-url_pdf: 'https://www.scopus.com/inward/record.uri?eid=2-s2.0-85174711734&doi=10.1007%2f978-3-031-43993-3_32&partnerID=40&md5=56fdbf3120e82d55d5b2cdf18544b14d'
+url_pdf: 'https://doi.org/10.1007/978-3-030-59725-2_40'
 url_code: ''
 url_dataset: ''
 url_poster: ''

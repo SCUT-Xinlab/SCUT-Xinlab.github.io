@@ -1,8 +1,8 @@
 ---
-title: Latest News
+title: News Highlights
 
 # Listing view
-view: compact
+view: news
 
 # Optional banner image (relative to `assets/media/` folder).
 banner:

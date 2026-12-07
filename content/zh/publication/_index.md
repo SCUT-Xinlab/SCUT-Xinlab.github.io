@@ -1,5 +1,5 @@
 ---
-title: 论文
+title: 论文与专利
 
 # Listing view
 view: citation

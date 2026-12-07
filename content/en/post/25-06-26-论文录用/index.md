@@ -7,8 +7,4 @@ image:
 
 📢 Congratulations to our lab member **Wenxuan Wu**, whose paper has been officially accepted by the prestigious conference **International Conference on Computer Vision (ICCV)**! 🎊
 
-
 <!--more-->
----
-
-🎊 Once again, congratulations to Wenxuan Wu! Wishing you continued breakthroughs and great achievements on your academic journey! 🚀

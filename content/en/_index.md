@@ -21,6 +21,7 @@ sections:
             <p> From 2018 to 2020, she was sponsored as a visiting scholar at the
             <strong>Biomedical Research Imaging Center, University of North Carolina at Chapel Hill</strong>, where she worked on machine learning-based research in
             <span>Infant Brain Imaging</span> and <span>Neurodevelopmental Disorder Analysis</span>.</p>
+            <p><a href="/en/author/xin-zhang/">Personal academic profile →</a></p>
           </div>
 
 
@@ -28,7 +29,7 @@ sections:
   
   - block: collection
     content:
-      title: '📣 Latest News'
+      title: '📣 News Highlights'
       subtitle:
       text:
       count: 4
@@ -42,7 +43,7 @@ sections:
       order: desc
       page_type: post
     design:
-      view: card
+      view: news
       columns: '1'
   
   # - block: markdown
@@ -67,7 +68,7 @@ sections:
 
   - block: collection
     content:
-      title: '📑 Latest Publications'
+      title: '📑 Publications & Patents'
       text: ""
       count: 4
       filters:

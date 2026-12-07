@@ -23,13 +23,14 @@ sections:
         <strong>美国北卡罗莱纳州立大学教堂山分校</strong>
         医学院数字影像中心访学，研究基于机器学习的
         <span>婴幼儿脑影像</span> 及 <span>发育疾病分析</span> 等。</p>
+        <p><a href="/zh/author/xin-zhang/">导师个人主页 →</a></p>
         </div>
 
 
   
   - block: collection
     content:
-      title: '📣 最新消息'
+      title: '📣 主要新闻'
       subtitle:
       text:
       count: 4
@@ -43,7 +44,7 @@ sections:
       order: desc
       page_type: post
     design:
-      view: card
+      view: news
       columns: '1'
   
   # - block: markdown
@@ -68,7 +69,7 @@ sections:
 
   - block: collection
     content:
-      title: '📑 最新论文'
+      title: '📑 论文与专利'
       text: ""
       count: 4
       filters:

@@ -1,8 +1,8 @@
 ---
-title: 最新消息
+title: 主要新闻
 
 # Listing view
-view: compact
+view: news
 
 # Optional banner image (relative to `assets/media/` folder).
 banner:

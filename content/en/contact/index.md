@@ -11,9 +11,8 @@ sections:
       text: |-
         Welcome to collaborate and exchange with us! We look forward to exploring new opportunities and solutions together. Whether it’s research collaboration, project exchange, or technical consultation, we are more than happy to connect and cooperate with you. Additionally, our lab recruits a number of recommended graduate students each year. Interested students are welcome to submit their resumes via email.
       email: eexinzhang@scut.edu.cn
-      phone: +86 180 2230 0488
       address:
-        street: South China University of Technology, Wushan Campus
+        street: Room 406D, Yifu Science Building, South China University of Technology, Wushan Campus
         city: Guangzhou
         region: Tianhe District
         postcode: '510641'
@@ -22,7 +21,7 @@ sections:
       coordinates:
         latitude: '23.152644'
         longitude: '113.344975'
-      directions: 4th Floor, Yifu Science Building
+      directions: Room 406D, 4th Floor, Yifu Science Building
       office_hours:
         - 'Weekdays 9:00 AM to 5:00 PM'
       # appointment_url: 'https://calendly.com'

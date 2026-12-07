@@ -7,8 +7,4 @@ image:
 
 📢 Congratulations to our lab member **Jiyu Qian**, whose paper has been officially accepted by the CCFC conference **IEEE Conference on Face and Gesture Recognition (FG)**! 🎊
 
-
 <!--more-->
----
-
-🎊 Once again, congratulations to Jiyu Qian! Wishing you continued breakthroughs and great achievements on your academic journey! 🚀

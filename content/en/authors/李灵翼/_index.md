@@ -15,7 +15,7 @@ role: 亚利桑那州立大学深造
 
 # Organizations/Affiliations
 organizations:
-  - name: 华南理工大学视觉实验室
+  - name: Intelligent Models and Visual Computing Laboratory
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
