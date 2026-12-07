@@ -2,7 +2,7 @@
 title: News & Activities
 
 # Listing view
-view: compact
+view: news
 
 # Optional banner image (relative to `assets/media/` folder).
 banner:

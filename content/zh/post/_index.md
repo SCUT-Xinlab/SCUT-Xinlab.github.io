@@ -2,7 +2,7 @@
 title: 新闻与活动
 
 # Listing view
-view: compact
+view: news
 
 # Optional banner image (relative to `assets/media/` folder).
 banner:

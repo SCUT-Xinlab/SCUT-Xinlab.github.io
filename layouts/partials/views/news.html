@@ -1,0 +1,30 @@
+{{/* News entries show the longer announcement once, rather than repeating the headline. */}}
+{{ $item := .item }}
+{{ $announcement := $item.Summary }}
+{{ with $item.Params.summary }}
+  {{ $announcement = . | markdownify | emojify }}
+{{ end }}
+<div class="media stream-item view-compact news-announcement">
+  <div class="media-body">
+    <div class="stream-meta article-metadata mb-2">
+      <time datetime="{{ $item.Date.Format "2006-01-02" }}">
+        {{ if eq site.Language.Lang "zh" }}{{ $item.Date.Format "2006年1月2日" }}{{ else }}{{ $item.Date.Format "January 2, 2006" }}{{ end }}
+      </time>
+    </div>
+    <a href="{{ $item.RelPermalink }}" class="summary-link" aria-label="{{ $item.Title }}">
+      <div class="article-style">
+        {{ if $announcement }}{{ $announcement }}{{ else }}{{ $item.Title }}{{ end }}
+      </div>
+    </a>
+  </div>
+  {{ $resource := partial "blox-core/functions/get_featured_image.html" $item }}
+  {{ with $resource }}
+    {{ $image := .Resize "150x" }}
+    {{ if ne $image.MediaType.SubType "gif" }}{{ $image = $image.Process "webp" }}{{ end }}
+    <div class="ml-3">
+      <a href="{{ $item.RelPermalink }}">
+        <img src="{{ $image.RelPermalink }}" height="{{ $image.Height }}" width="{{ $image.Width }}" alt="{{ $item.Title }}" loading="lazy">
+      </a>
+    </div>
+  {{ end }}
+</div>

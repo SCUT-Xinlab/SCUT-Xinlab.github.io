@@ -44,7 +44,7 @@ sections:
       order: desc
       page_type: post
     design:
-      view: card
+      view: news
       columns: '1'
   
   # - block: markdown
