@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: 
+role: "小鹏汽车"
 
 # Organizations/Affiliations
 organizations:
@@ -47,8 +47,7 @@ email: 'eerzzhao@mail.scut.edu.cn'
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - 正式成员
-  # - 已毕业成员
+  - 已毕业成员
 ---
 
-赵任知是该实验室的硕士二年级学生。他的研究兴趣是使用人工智能方法分析脑科学问题，模态包括弥散态MRI、功能态MRI和EEG。
+赵任知已毕业，就职于小鹏汽车。他的研究兴趣是使用人工智能方法分析脑科学问题，模态包括弥散态MRI、功能态MRI和EEG。
