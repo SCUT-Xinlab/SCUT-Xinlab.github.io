@@ -94,7 +94,7 @@ sections:
         - 对人工智能领域的研究充满兴趣
         - 具有一定的项目经验以及编程能力
 
-        感兴趣的同学可以通过邮件发送个人简历：[点击这里发送邮件](mailto:eexinzhang@scut.edu.cn) 😃
+        感兴趣的同学请将个人简历发送至邮箱：[eexinzhang at scut.edu.cn](mailto:eexinzhang@scut.edu.cn?subject=%E7%94%B3%E8%AF%B7%E5%8A%A0%E5%85%A5%E5%AE%9E%E9%AA%8C%E5%AE%A4)，邮件主题请注明 **申请加入实验室**。 😃
     design:
       columns: '1'
       # background:
