@@ -11,9 +11,8 @@ sections:
       text: |-
          欢迎您与我们合作交流！我们期待与您共同探索新的机会和解决方案。无论是研究合作、项目交流，还是技术咨询，我们都非常乐意与您沟通合作。此外，实验室每年招收若干名保研推免生，欢迎感兴趣的同学通过邮件提交个人简历。
       email: eexinzhang@scut.edu.cn
-      phone: +86 180 2230 0488
       address:
-        street: 华南理工大学五山校区
+        street: 华南理工大学五山校区逸夫科学馆406D
         city: 广州市
         region: 天河区
         postcode: '510641'
@@ -22,7 +21,7 @@ sections:
       coordinates:
         latitude: '23.152644'
         longitude: '113.344975'
-      directions: 逸夫科学馆4楼
+      directions: 逸夫科学馆4楼406D
       office_hours:
         - '工作日 9:00 到 17:00'
       # appointment_url: 'https://calendly.com'

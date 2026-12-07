@@ -1,5 +1,5 @@
 ---
-title: Latest News
+title: News & Activities
 
 # Listing view
 view: compact

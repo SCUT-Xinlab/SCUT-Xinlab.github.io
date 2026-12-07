@@ -11,8 +11,8 @@ sections:
       # Choose which groups/teams of users to display.
       #   Edit `user_groups` in each user's profile to add them to one or more of these groups.
       user_groups:
+          - 导师
           - 正式成员
-          - Principal Investigators
           - Researchers
           - Grad Students
           - Administration

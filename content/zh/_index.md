@@ -23,6 +23,7 @@ sections:
         <strong>美国北卡罗莱纳州立大学教堂山分校</strong>
         医学院数字影像中心访学，研究基于机器学习的
         <span>婴幼儿脑影像</span> 及 <span>发育疾病分析</span> 等。</p>
+        <p><a href="/zh/author/xin-zhang/">导师个人主页 →</a></p>
         </div>
 
 
