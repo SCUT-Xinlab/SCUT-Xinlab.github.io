@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: 
+role: "字节跳动"
 
 # Organizations/Affiliations
 organizations:
@@ -45,8 +45,7 @@ email: '1599246774@qq.com'
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - 正式成员
-  # - 已毕业成员
+  - 已毕业成员
 ---
 
-钱济宇是实验室的研二学生。他的研究兴趣包括包括手势识别，序列建模和推荐算法。
+钱济宇已毕业，就职于字节跳动。他的研究兴趣包括手势识别、序列建模和推荐算法。

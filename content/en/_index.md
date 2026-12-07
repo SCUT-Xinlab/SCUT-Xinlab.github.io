@@ -93,7 +93,7 @@ sections:
         - Strong interest in artificial intelligence research
         - Relevant project experience and programming skills
 
-        If interested, please send your CV via email: [Click here to send email](mailto:eexinzhang@scut.edu.cn) 😃
+        If interested, please send your CV to [eexinzhang at scut.edu.cn](mailto:eexinzhang@scut.edu.cn?subject=Application%20to%20Join%20the%20Lab) with the subject **Application to Join the Lab**. 😃
     design:
       columns: '1'
       # background:

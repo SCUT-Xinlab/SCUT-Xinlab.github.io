@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: 
+role: "南方电网集团公司"
 
 # Organizations/Affiliations
 organizations:
@@ -35,8 +35,7 @@ email:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - 正式成员
-  # - 已毕业成员
+  - 已毕业成员
 ---
 
 
