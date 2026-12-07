@@ -8,3 +8,5 @@ tags:
 🎉 Congratulations to our lab member **Zihao Tan** on the acceptance of his paper at the **AAAI Conference on Artificial Intelligence (AAAI, CCF-A)**!
 
 <!--more-->
+
+The paper title will be added once it is publicly available.
