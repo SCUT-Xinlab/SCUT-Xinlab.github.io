@@ -34,6 +34,8 @@ publication_short: In *IEEE Transactions on Medical Imaging, IEEE TMI*
 
 # Display this page in the Featured widget?
 featured: true
+tags:
+  - selected-publications
 
 # Custom links
 url_pdf: 'https://www.scopus.com/inward/record.uri?eid=2-s2.0-85129599451&doi=10.1109%2fTMI.2022.3171778&partnerID=40&md5=42c050ab10d9bf097c74ad817e856910'

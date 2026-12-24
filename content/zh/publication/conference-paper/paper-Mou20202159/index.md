@@ -24,6 +24,8 @@ publication_short: In *Proceedings of the 28th ACM International Conference on M
 
 # Display this page in the Featured widget?
 featured: true
+tags:
+  - selected-publications
 
 # Custom links
 url_pdf: 'https://www.scopus.com/inward/record.uri?eid=2-s2.0-85106877345&doi=10.1145%2f3394171.3413685&partnerID=40&md5=389816d6e37f2e43275b924606a7f3de'

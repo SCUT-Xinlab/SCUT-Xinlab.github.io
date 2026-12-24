@@ -16,6 +16,8 @@ publication_types: ["paper-conference"]
 publication: "In *International Conference on Machine Learning (ICML 2026)*"
 publication_short: "International Conference on Machine Learning (ICML 2026)"
 featured: false
+tags:
+  - selected-publications
 url_source: "https://proceedings.mlr.press/v306/yu26g.html"
 ---
 

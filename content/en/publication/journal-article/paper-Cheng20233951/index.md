@@ -29,6 +29,8 @@ publication_short: In *IEEE Transactions on Multimedia, IEEE TMM*
 
 # Display this page in the Featured widget?
 featured: true
+tags:
+  - selected-publications
 
 # Custom links
 url_pdf: 'https://www.scopus.com/inward/record.uri?eid=2-s2.0-85181842547&doi=10.1109%2fTMM.2023.3318242&partnerID=40&md5=bee7f075b3944b1adaa12288e02a8b8e'

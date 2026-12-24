@@ -16,6 +16,8 @@ publication_types: ["article-journal"]
 publication: "*Medical Image Analysis*"
 publication_short: "Medical Image Analysis"
 featured: false
+tags:
+  - selected-publications
 doi: "10.1016/j.media.2025.103860"
 url_source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13071943/"
 summary: "用于预测婴儿期个体化功能连接组发育的三元纵向掩码自编码器"
