@@ -71,7 +71,7 @@ sections:
     content:
       title: '📑 Selected Publications'
       text: ""
-      count: 9
+      count: 11
       filters:
         folders:
           - publication

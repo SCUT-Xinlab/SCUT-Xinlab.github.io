@@ -70,7 +70,7 @@ sections:
     content:
       title: '📑 代表论文'
       text: ""
-      count: 9
+      count: 11
       filters:
         folders:
           - publication

@@ -1,8 +1,6 @@
 {{ $lang := site.Language.Lang }}
 {{ $copy := index site.Data.lab_home $lang }}
-{{ $otherLang := cond (eq $lang "zh") "en" "zh" }}
 {{ $home := . }}
-{{ $hero := index .Params.sections 0 }}
 {{ $collections := where .Params.sections "block" "collection" }}
 {{ $newsSettings := index $collections 0 }}
 {{ $pubSettings := index $collections 1 }}
@@ -12,8 +10,7 @@
 {{ $papers = first $pubSettings.content.count $papers.ByDate.Reverse }}
 {{ $profile := site.GetPage "authors/zhang-xin" }}
 {{ $portrait := resources.Get "media/person.png" }}
-{{ $teamPost := site.GetPage "post/24-11-07-team-building" }}
-{{ $teamImage := $teamPost.Resources.GetMatch "featured*" }}
+{{ $aaai := site.GetPage "post/26-12-01-aaai" }}
 {{ $recruitment := index (where .Params.sections "block" "markdown") 0 }}
 <div class="lab-home" lang="{{ $lang }}">
   <section class="lab-hero" aria-labelledby="lab-name">
@@ -23,27 +20,40 @@
         <h1 id="lab-name">{{ if eq $lang "zh" }}<span>智能模型与</span><span>视觉计算实验室</span>{{ else }}{{ $copy.name }}{{ end }}</h1>
         <p class="lab-hero-subtitle">{{ $copy.subtitle }}</p>
         <p class="lab-intro">{{ $copy.introduction }}</p>
-        <div class="lab-director-mini">
-          {{ with $portrait }}{{ $thumb := .Fill "112x112 Top webp" }}<img src="{{ $thumb.RelPermalink }}" alt="{{ $copy.director_name }}" width="56" height="56">{{ end }}
-          <div>
-            <div class="lab-small-label">{{ $copy.director_label }}</div>
-            <a class="lab-director-name" href="{{ $profile.RelPermalink }}">{{ $copy.director_name }} <span aria-hidden="true">↗</span></a>
-            <p>{{ $copy.director_role }}</p>
-          </div>
-        </div>
         <div class="lab-actions">
-          <a class="lab-button lab-button-primary" href="#research">{{ $copy.research_link }} <span aria-hidden="true">→</span></a>
+          <a class="lab-button lab-button-primary" href="{{ $profile.RelPermalink }}">{{ $copy.profile_link }} <span aria-hidden="true">→</span></a>
           <a class="lab-button lab-button-secondary" href="#join">{{ $copy.join_link }}</a>
-          <a class="lab-language" href="/{{ $otherLang }}/" hreflang="{{ $otherLang }}">{{ $copy.language_label }}</a>
         </div>
       </div>
-      <figure class="lab-team-figure">
-        {{ with $teamImage }}
-          {{ $photo := .Resize "1100x webp" }}
-          <img src="{{ $photo.RelPermalink }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" alt="{{ $copy.team_caption }}" fetchpriority="high">
+      <aside class="lab-director-card" aria-label="{{ $copy.director_label }}">
+        <div class="lab-director-header">
+          {{ with $portrait }}{{ $thumb := .Fill "224x224 Top webp" }}<img src="{{ $thumb.RelPermalink }}" alt="{{ $copy.director_name }}" width="112" height="112">{{ end }}
+          <div>
+            <div class="lab-small-label">{{ $copy.director_label }}</div>
+            <h2><a href="{{ $profile.RelPermalink }}">{{ $copy.director_name }}</a></h2>
+            <p class="lab-director-role">{{ $copy.director_role }}</p>
+          </div>
+        </div>
+        <p class="lab-director-bio">{{ $copy.director_bio }}</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="lab-section lab-research-section" id="research" aria-labelledby="research-heading">
+    <div class="lab-wrap">
+      <div class="lab-section-heading"><h2 id="research-heading">{{ $copy.research_title }}</h2></div>
+      <div class="lab-research-grid">
+        {{ range $copy.research }}
+          <article class="lab-research-card">
+            <div class="lab-research-icon"><i class="fas fa-{{ .icon }}" aria-hidden="true"></i></div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .description }}</p>
+            <ul class="lab-research-keywords">
+              {{ range .keywords }}<li>{{ . }}</li>{{ end }}
+            </ul>
+          </article>
         {{ end }}
-        <figcaption><span>{{ $copy.team_caption }}</span><a href="{{ "people/" | relLangURL }}">{{ $copy.team_link }} <span aria-hidden="true">→</span></a></figcaption>
-      </figure>
+      </div>
     </div>
   </section>
 
@@ -67,21 +77,6 @@
     </div>
   </section>
 
-  <section class="lab-section lab-research-section" id="research" aria-labelledby="research-heading">
-    <div class="lab-wrap">
-      <div class="lab-section-heading"><h2 id="research-heading">{{ $copy.research_title }}</h2></div>
-      <div class="lab-research-grid">
-        {{ range $copy.research }}
-          <article class="lab-research-card">
-            <div class="lab-research-icon"><i class="fas fa-{{ .icon }}" aria-hidden="true"></i></div>
-            <h3>{{ .title }}</h3>
-            <p>{{ .description }}</p>
-          </article>
-        {{ end }}
-      </div>
-    </div>
-  </section>
-
   <section class="lab-section lab-publications-section" id="publications" aria-labelledby="publications-heading">
     <div class="lab-wrap">
       <div class="lab-section-heading">
@@ -89,6 +84,20 @@
         <a class="lab-text-link" href="{{ "publication/" | relLangURL }}">{{ $copy.publication_link }} <span aria-hidden="true">→</span></a>
       </div>
       <div class="lab-publication-grid">
+        {{ with $aaai }}
+          <article class="lab-paper-card">
+            <div class="lab-paper-meta">
+              <span class="lab-paper-venue">AAAI</span>
+              <span class="lab-paper-year">2027</span>
+            </div>
+            <span class="lab-paper-rank lab-rank-conference">CCF-A</span>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <p class="lab-paper-authors">{{ $copy.accepted_status }}</p>
+            <div class="lab-paper-links">
+              <a href="{{ .RelPermalink }}">{{ $copy.acceptance_link }} <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        {{ end }}
         {{ range $papers }}
           {{ $key := path.Base .File.Dir }}
           {{ $venue := index site.Data.lab_home.venues $key }}
@@ -97,7 +106,7 @@
               <span class="lab-paper-venue">{{ if $venue }}{{ $venue.name }}{{ else }}{{ .Params.publication_short | default .Params.publication | markdownify | plainify }}{{ end }}</span>
               <span class="lab-paper-year">{{ .Date.Format "2006" }}</span>
             </div>
-            {{ with $venue }}<span class="lab-paper-rank {{ if eq .category "CCF-A" }}lab-rank-conference{{ end }}">{{ .category }}</span>{{ end }}
+            {{ with $venue }}{{ with .category }}<span class="lab-paper-rank {{ if eq . "CCF-A" }}lab-rank-conference{{ end }}">{{ . }}</span>{{ end }}{{ end }}
             <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             <p class="lab-paper-authors">{{ delimit .Params.authors " · " }}</p>
             <div class="lab-paper-links">
@@ -108,24 +117,6 @@
             </div>
           </article>
         {{ end }}
-      </div>
-    </div>
-  </section>
-
-  <section class="lab-section lab-biography-section" id="director" aria-labelledby="director-heading">
-    <div class="lab-wrap">
-      <div class="lab-section-heading">
-        <h2 id="director-heading">{{ $copy.biography_title }}</h2>
-        <a class="lab-text-link" href="{{ $profile.RelPermalink }}">{{ $copy.profile_link }} <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="lab-biography-layout">
-        <aside class="lab-biography-photo">
-          {{ with $portrait }}{{ $photo := .Resize "360x webp" }}<img src="{{ $photo.RelPermalink }}" alt="{{ $copy.director_name }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" loading="lazy">{{ end }}
-          <h3>{{ $copy.director_name }}</h3><p>{{ $copy.director_role }}</p>
-        </aside>
-        <div class="lab-biography-text">
-          {{ $hero.content.text | $home.RenderString }}
-        </div>
       </div>
     </div>
   </section>
