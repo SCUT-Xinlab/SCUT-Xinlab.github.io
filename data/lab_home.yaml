@@ -1,0 +1,90 @@
+zh:
+  institution: 华南理工大学 · 电子与信息学院
+  name: 智能模型与视觉计算实验室
+  subtitle: 人工智能 · 视觉计算 · 医学数据分析
+  introduction: 实验室隶属徐向民教授团队，由张鑫教授负责。我们长期开展人工智能、计算机视觉、机器学习、医学数据分析和多模态大模型研究，关注智能计算方法与真实应用场景的结合。
+  director_label: 实验室负责人
+  director_name: 张鑫 教授
+  director_role: 博士生导师 · 人工智能系主任
+  profile_link: 个人主页
+  research_link: 了解研究方向
+  join_link: 加入我们
+  team_caption: 实验室团建合影 · 2024年11月
+  team_link: 认识实验室成员
+  news_title: 主要新闻
+  news_link: 查看全部新闻
+  research_title: 研究方向
+  research:
+    - title: 计算机视觉
+      description: 图像与视频理解、视觉特征学习及智能人机交互。
+      icon: eye
+    - title: 机器学习
+      description: 深度学习、图神经网络及数据驱动的智能模型。
+      icon: network-wired
+    - title: 医学数据分析
+      description: 面向医学影像、病理、基因和临床数据的智能分析，包含脑影像及脑功能网络研究。
+      icon: brain
+    - title: 多模态大模型
+      description: 多模态数据的联合表征、理解与人工智能模型研究。
+      icon: layer-group
+  publication_title: 代表论文
+  publication_link: 查看全部论文与专利
+  paper_link: 论文详情
+  source_link: 原文
+  biography_title: 负责人介绍
+  recruitment_title: 加入实验室
+  recruitment_lead: 欢迎本科生、博士生和博士后长期加入。
+  email_label: 招新邮箱
+  email_subject: 申请加入实验室
+  contact_link: 联系我们
+  language_label: English
+en:
+  institution: SOUTH CHINA UNIVERSITY OF TECHNOLOGY · SCHOOL OF ELECTRONICS AND INFORMATION
+  name: Intelligent Models and Visual Computing Laboratory
+  subtitle: Artificial Intelligence · Visual Computing · Medical Data Analysis
+  introduction: Led by Professor Xin Zhang within Professor Xiangmin Xu’s research team, our laboratory explores artificial intelligence, computer vision, machine learning, medical data analysis, and multimodal large models, connecting intelligent computing methods with real-world applications.
+  director_label: Principal Investigator
+  director_name: Professor Xin Zhang
+  director_role: PhD Supervisor · Head of the Department of Artificial Intelligence
+  profile_link: Academic profile
+  research_link: Explore research
+  join_link: Join us
+  team_caption: Lab team-building photo · November 2024
+  team_link: Meet the lab
+  news_title: News Highlights
+  news_link: All news
+  research_title: Research Directions
+  research:
+    - title: Computer Vision
+      description: Image and video understanding, visual representation learning, and intelligent human–computer interaction.
+      icon: eye
+    - title: Machine Learning
+      description: Deep learning, graph neural networks, and data-driven intelligent models.
+      icon: network-wired
+    - title: Medical Data Analysis
+      description: Intelligent analysis of imaging, pathology, genomics, and clinical data, including brain imaging and functional brain networks.
+      icon: brain
+    - title: Multimodal Large Models
+      description: Joint representation and understanding of multimodal data and AI models.
+      icon: layer-group
+  publication_title: Selected Publications
+  publication_link: All publications & patents
+  paper_link: Paper details
+  source_link: Source
+  biography_title: Principal Investigator
+  recruitment_title: Join Our Lab
+  recruitment_lead: We welcome undergraduate, PhD, and postdoctoral applicants on an ongoing basis.
+  email_label: Recruitment email
+  email_subject: Application to Join the Lab
+  contact_link: Contact us
+  language_label: 中文
+venues:
+  yu2026neurips: {name: ICML, category: CCF-A}
+  wu2025trajectory: {name: ICCV, category: CCF-A}
+  paper-Li20198585: {name: AAAI, category: CCF-A}
+  paper-Mou20202159: {name: ACM MM, category: CCF-A}
+  xia2026triplet: {name: Medical Image Analysis, category: JCR Q1}
+  paper-Li20222764: {name: IEEE T-MI, category: JCR Q1}
+  paper-Tan20247299: {name: IEEE T-NNLS, category: JCR Q1}
+  xu2026multitask: {name: IEEE JBHI, category: JCR Q1}
+  paper-Cheng20233951: {name: IEEE T-MM, category: JCR Q1}
