@@ -1,12 +1,13 @@
 zh:
   institution: 华南理工大学 · 电子与信息学院
   name: 智能模型与视觉计算实验室
-  introduction: "我们研究如何从影像、时序信号与多模态数据中理解医学问题，并对个体状态的变化进行建模与预测。"
+  introduction: "我们运用前沿人工智能（AI）方法，从影像、时序信号和文本等多模态数据中理解医学等领域的专业问题，并对个体与群体的状态变化进行建模和预测。"
+  affiliation: "实验室隶属徐向民教授团队。"
   director_label: 实验室负责人
   director_name: 张鑫 教授
   director_role: 博士生导师 · 人工智能系主任
   profile_link: 个人主页
-  director_bio: "隶属徐向民教授团队。获俄克拉荷马州立大学硕士及博士学位，曾赴北卡罗来纳大学教堂山分校医学院访学。"
+  director_bio: "本科毕业于西北工业大学，在俄克拉荷马州立大学获硕士及博士学位，曾赴北卡罗来纳大学教堂山分校医学院访学。"
   join_link: 加入我们
   news_title: 主要新闻
   news_link: 查看全部新闻
@@ -40,12 +41,13 @@ zh:
 en:
   institution: SOUTH CHINA UNIVERSITY OF TECHNOLOGY · SCHOOL OF ELECTRONICS AND INFORMATION
   name: Intelligent Models and Visual Computing Laboratory
-  introduction: "We study how images, temporal signals, and multimodal data can help us understand medical problems and model how an individual’s health changes over time."
+  introduction: "We use advanced artificial intelligence (AI) methods to study domain-specific problems in medicine and related fields. Drawing on multimodal data such as images, time series, and text, we model and predict changes at the individual and population levels."
+  affiliation: "The lab is part of Professor Xiangmin Xu’s research team."
   director_label: Principal Investigator
   director_name: Professor Xin Zhang
   director_role: PhD Supervisor · Head of the Department of Artificial Intelligence
   profile_link: Academic profile
-  director_bio: "A member of Professor Xiangmin Xu’s research team, she earned her master’s and doctoral degrees at Oklahoma State University and was a visiting scholar at the UNC Chapel Hill School of Medicine."
+  director_bio: "She received her bachelor’s degree from Northwestern Polytechnical University and her master’s and doctoral degrees from Oklahoma State University. She was a visiting scholar at the University of North Carolina at Chapel Hill School of Medicine."
   join_link: Join us
   news_title: News Highlights
   news_link: All news
