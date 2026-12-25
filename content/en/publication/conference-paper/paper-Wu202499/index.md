@@ -14,7 +14,7 @@ authors:
 # Author notes (optional)
 author_notes: []
 
-date: '2024-01-01T00:00:00Z'
+date: '2024-10-04T00:00:00Z'
 doi: '10.1007/978-3-031-72069-7_10'
 
 # Schedule page publish date (NOT publication's date).
@@ -29,6 +29,8 @@ publication_short: In *In International Conference on Medical Image Computing an
 
 # Display this page in the Featured widget?
 featured: true
+tags:
+  - selected-publications
 
 # Custom links
 url_pdf: 'https://www.scopus.com/inward/record.uri?eid=2-s2.0-85206436648&doi=10.1007%2f978-3-031-72069-7_10&partnerID=40&md5=7639b59759229ed75a9030ae9645c61e'

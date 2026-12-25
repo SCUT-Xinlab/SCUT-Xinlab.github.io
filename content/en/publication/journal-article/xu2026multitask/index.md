@@ -12,6 +12,8 @@ publication_types: ["article-journal"]
 publication: "*IEEE Journal of Biomedical and Health Informatics*"
 publication_short: "IEEE Journal of Biomedical and Health Informatics"
 featured: false
+tags:
+  - selected-publications
 doi: "10.1109/JBHI.2026.3692195"
 url_source: "https://pubmed.ncbi.nlm.nih.gov/42118631/"
 ---

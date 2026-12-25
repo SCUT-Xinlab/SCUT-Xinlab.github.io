@@ -42,6 +42,8 @@ summary:
 
 # Display this page in the Featured widget?
 featured: true
+tags:
+  - selected-publications
 
 # Custom links
 url_pdf: 'https://papers.miccai.org/miccai-2024/paper/3884_paper.pdf'

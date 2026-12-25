@@ -1,0 +1,7 @@
+{{ define "main" }}
+  {{ if .IsHome }}
+    {{ partial "lab-home.html" . }}
+  {{ else }}
+    {{ partial "landing_page.html" . }}
+  {{ end }}
+{{ end }}

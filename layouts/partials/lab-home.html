@@ -1,0 +1,126 @@
+{{ $lang := site.Language.Lang }}
+{{ $copy := index site.Data.lab_home $lang }}
+{{ $home := . }}
+{{ $collections := where .Params.sections "block" "collection" }}
+{{ $newsSettings := index $collections 0 }}
+{{ $pubSettings := index $collections 1 }}
+{{ $news := first $newsSettings.content.count (where site.RegularPages "Section" "post").ByDate.Reverse }}
+{{ $papers := where site.RegularPages "Section" "publication" }}
+{{ $papers = $papers | intersect (site.GetPage (printf "tags/%s" $pubSettings.content.filters.tag)).Pages }}
+{{ $papers = first $pubSettings.content.count $papers.ByDate.Reverse }}
+{{ $profile := site.GetPage "authors/zhang-xin" }}
+{{ $portrait := resources.Get "media/person.png" }}
+{{ $recruitment := index (where .Params.sections "block" "markdown") 0 }}
+<div class="lab-home" lang="{{ $lang }}">
+  <section class="lab-hero" aria-labelledby="lab-name">
+    <div class="lab-wrap lab-hero-layout">
+      <div class="lab-hero-intro">
+        <div class="lab-institution">{{ $copy.institution }}</div>
+        <h1 id="lab-name">{{ if eq $lang "zh" }}<span>智能模型与</span><span>视觉计算实验室</span>{{ else }}{{ $copy.name }}{{ end }}</h1>
+        <p class="lab-intro">{{ $copy.introduction }}</p>
+        <p class="lab-affiliation">{{ $copy.affiliation }}</p>
+        <div class="lab-actions">
+          <a class="lab-button lab-button-primary" href="#join">{{ $copy.join_link }}</a>
+        </div>
+      </div>
+      <aside class="lab-director-card" aria-label="{{ $copy.director_label }}">
+        <div class="lab-director-header">
+          {{ with $portrait }}{{ $thumb := .Fill "224x224 Top webp" }}<img src="{{ $thumb.RelPermalink }}" alt="{{ $copy.director_name }}" width="112" height="112">{{ end }}
+          <div>
+            <div class="lab-small-label">{{ $copy.director_label }}</div>
+            <h2>{{ $copy.director_name }}</h2>
+            <p class="lab-director-role">{{ $copy.director_role }}</p>
+          </div>
+        </div>
+        <p class="lab-director-bio">{{ $copy.director_bio }}</p>
+        <a class="lab-director-link" href="{{ $profile.RelPermalink }}">{{ $copy.profile_link }} <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="lab-section lab-research-section" id="research" aria-labelledby="research-heading">
+    <div class="lab-wrap">
+      <div class="lab-section-heading"><h2 id="research-heading">{{ $copy.research_title }}</h2></div>
+      <div class="lab-research-grid">
+        {{ range $copy.research }}
+          <article class="lab-research-card">
+            <div class="lab-research-icon"><i class="fas fa-{{ .icon }}" aria-hidden="true"></i></div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .description }}</p>
+            <ul class="lab-research-keywords">
+              {{ range .keywords }}<li>{{ . }}</li>{{ end }}
+            </ul>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-section lab-news-section" id="news" aria-labelledby="news-heading">
+    <div class="lab-wrap">
+      <div class="lab-section-heading">
+        <h2 id="news-heading">{{ $copy.news_title }}</h2>
+        <a class="lab-text-link" href="{{ "post/" | relLangURL }}">{{ $copy.news_link }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="lab-news-list">
+        {{ range $news }}
+          {{ $announcement := .Summary }}
+          {{ with .Params.summary }}{{ $announcement = . | markdownify | emojify }}{{ end }}
+          <article class="lab-news-item">
+            <time datetime="{{ .Date.Format "2006-01-02" }}"><span>{{ .Date.Format "01.02" }}</span><small>{{ .Date.Format "2006" }}</small></time>
+            <a href="{{ .RelPermalink }}" aria-label="{{ .Title }}">{{ if $announcement }}{{ $announcement }}{{ else }}{{ .Title }}{{ end }}</a>
+            <span class="lab-news-arrow" aria-hidden="true">↗</span>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-section lab-publications-section" id="publications" aria-labelledby="publications-heading">
+    <div class="lab-wrap">
+      <div class="lab-section-heading">
+        <h2 id="publications-heading">{{ $copy.publication_title }}</h2>
+        <a class="lab-text-link" href="{{ "publication/" | relLangURL }}">{{ $copy.publication_link }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="lab-publication-grid">
+        {{ range $papers }}
+          {{ $key := path.Base .File.Dir }}
+          {{ $venue := index site.Data.lab_home.venues $key }}
+          <article class="lab-paper-card">
+            <div class="lab-paper-meta">
+              <span class="lab-paper-venue">{{ if $venue }}{{ $venue.name }}{{ else }}{{ .Params.publication_short | default .Params.publication | markdownify | plainify }}{{ end }}</span>
+              <span class="lab-paper-year">{{ .Date.Format "2006" }}</span>
+            </div>
+            {{ with $venue }}{{ with .category }}<span class="lab-paper-rank {{ if eq . "CCF-A" }}lab-rank-conference{{ end }}">{{ . }}</span>{{ end }}{{ end }}
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <p class="lab-paper-authors">{{ delimit .Params.authors " · " }}</p>
+            <div class="lab-paper-links">
+              <a href="{{ .RelPermalink }}">{{ $copy.paper_link }} <span aria-hidden="true">→</span></a>
+              {{ $source := .Params.url_source }}
+              {{ with .Params.doi }}{{ $source = printf "https://doi.org/%s" . }}{{ end }}
+              {{ with $source }}<a href="{{ . }}">{{ $copy.source_link }} <span aria-hidden="true">↗</span></a>{{ end }}
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-section lab-join-section" id="join" aria-labelledby="join-heading">
+    <div class="lab-wrap">
+      <div class="lab-join-panel">
+        <div>
+          <h2 id="join-heading">{{ $copy.recruitment_title }}</h2>
+          <p class="lab-join-lead">{{ $copy.recruitment_lead }}</p>
+          {{ replaceRE "(?m)^.*mailto:.*$" "" $recruitment.content.text | $home.RenderString }}
+        </div>
+        <div class="lab-join-contact">
+          <span class="lab-small-label">{{ $copy.email_label }}</span>
+          {{ $subject := replace ($copy.email_subject | urlquery) "+" "%20" }}<a href="{{ printf "mailto:eexinzhang@scut.edu.cn?subject=%s" $subject | safeURL }}">eexinzhang at scut.edu.cn</a>
+          <p>{{ if eq $lang "zh" }}请发送个人简历，邮件主题注明{{ else }}Send your CV with the subject{{ end }} <strong>{{ $copy.email_subject }}</strong></p>
+          <a class="lab-button lab-button-secondary" href="{{ "contact/" | relLangURL }}">{{ $copy.contact_link }} <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
