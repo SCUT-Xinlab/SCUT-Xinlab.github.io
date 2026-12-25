@@ -1,40 +1,37 @@
 zh:
   institution: 华南理工大学 · 电子与信息学院
   name: 智能模型与视觉计算实验室
-  subtitle: 人工智能 · 视觉计算 · 医学数据分析
-  introduction: "实验室隶属徐向民教授团队，由张鑫教授负责。我们围绕医学影像、时序数据和多模态信息开展研究，探索人工智能在医学理解、预测和决策支持中的应用。"
+  introduction: "我们研究如何从影像、时序信号与多模态数据中理解医学问题，并对个体状态的变化进行建模与预测。"
   director_label: 实验室负责人
   director_name: 张鑫 教授
   director_role: 博士生导师 · 人工智能系主任
   profile_link: 个人主页
-  director_bio: "张鑫，华南理工大学教授、博士生导师，现任电子与信息学院人工智能系主任、广东省全民脑健康全域智算工程研究中心副主任。本科毕业于西北工业大学，获美国俄克拉荷马州立大学硕士及博士学位，曾赴北卡罗来纳大学教堂山分校医学院访学。研究聚焦医学人工智能与视觉计算，获广东省科技进步奖一等奖及省级教学成果奖。"
+  director_bio: "隶属徐向民教授团队。获俄克拉荷马州立大学硕士及博士学位，曾赴北卡罗来纳大学教堂山分校医学院访学。"
   join_link: 加入我们
   news_title: 主要新闻
   news_link: 查看全部新闻
   research_title: 研究方向
   research:
     - title: "医学影像分析"
-      description: "以胎儿和婴幼儿脑影像为重点，研究低分辨率或受运动影响的 MRI 重建、皮层结构表征和脑功能网络分析，为脑发育评估提供量化方法。"
+      description: "围绕医学视觉基础模型与跨域泛化，研究如何从不同成像条件下获得可靠的结构和功能信息。以胎儿脑 MRI 重建、皮层建模和脑功能网络分析为切入点，探索可迁移的影像表征。"
       icon: brain
-      keywords: ["胎儿脑 MRI","三维重建","皮层表面","功能连接"]
+      keywords: ["医学视觉基础模型","MRI 重建","皮层建模","跨域泛化"]
     - title: "时序数据分析"
-      description: "研究如何从心电、脑电和人体动作序列中识别有意义的变化，结合时序表征学习和路径签名方法，支持信号识别、分类与预测。"
+      description: "面向心电、脑电和人体动作等动态信号，探索自监督预训练和时序基础模型。结合已有的心电表征与动作序列研究，关注如何理解长程变化，并在不同人群和场景中实现稳健预测。"
       icon: chart-line
-      keywords: ["心电与脑电","动作序列","路径签名","时序表征"]
+      keywords: ["时序基础模型","生理信号","自监督学习","长程预测"]
     - title: "多模态大模型及智能体"
-      description: "研究影像、生理信号和文本的联合表征与对齐，探索利用大模型和智能体组织、核验证据，支持医学视觉问答和跨中心 MRI 数据处理。"
+      description: "以影像、文本和生理信号之间的对齐为基础，关注医学多模态大模型的推理能力，以及智能体如何检索、组织和核验证据。结合医学视觉问答与跨中心 MRI 数据处理工作，探索结果可追溯的智能工作流。"
       icon: layer-group
-      keywords: ["跨模态对齐","医学视觉问答","视觉证据","智能体"]
+      keywords: ["跨模态对齐","医学推理","证据溯源","智能体协作"]
     - title: "医学世界模型"
-      description: "基于婴幼儿纵向脑影像、皮层发育轨迹及功能连接组预测等工作，探索能表征个体状态及其随时间演变的模型，为发育趋势预测和情景推演建立基础。"
+      description: "以纵向脑影像、皮层发育轨迹和功能连接组预测为基础，探索如何表征个体健康状态及其随时间的演变。关注多源观测下的状态建模、个体化预测和情景推演。"
       icon: project-diagram
-      keywords: ["纵向脑影像","发育轨迹","功能连接组","演变预测"]
+      keywords: ["纵向脑影像","状态演化","个体化预测","情景推演"]
   publication_title: 代表论文
   publication_link: 查看全部论文与专利
   paper_link: 论文详情
   source_link: 原文
-  accepted_status: "已录用 · 题名待公开"
-  acceptance_link: "查看录用新闻"
   recruitment_title: 加入实验室
   recruitment_lead: 欢迎本科生、博士生和博士后长期加入。
   email_label: 招新邮箱
@@ -43,40 +40,37 @@ zh:
 en:
   institution: SOUTH CHINA UNIVERSITY OF TECHNOLOGY · SCHOOL OF ELECTRONICS AND INFORMATION
   name: Intelligent Models and Visual Computing Laboratory
-  subtitle: Artificial Intelligence · Visual Computing · Medical Data Analysis
-  introduction: "Led by Professor Xin Zhang within Professor Xiangmin Xu’s research team, the lab studies medical imaging, temporal data, and multimodal information, with applications in medical understanding, prediction, and decision support."
+  introduction: "We study how images, temporal signals, and multimodal data can help us understand medical problems and model how an individual’s health changes over time."
   director_label: Principal Investigator
   director_name: Professor Xin Zhang
   director_role: PhD Supervisor · Head of the Department of Artificial Intelligence
   profile_link: Academic profile
-  director_bio: "Xin Zhang is a professor and PhD supervisor at South China University of Technology. She heads the Department of Artificial Intelligence and serves as deputy director of the Guangdong Provincial Engineering Research Center for Intelligent Computing for Population Brain Health. She studied at Northwestern Polytechnical University and Oklahoma State University and was a visiting scholar at the UNC Chapel Hill School of Medicine. Her research focuses on medical AI and visual computing. She has received a first prize for Guangdong Science and Technology Progress and provincial teaching achievement awards."
+  director_bio: "A member of Professor Xiangmin Xu’s research team, she earned her master’s and doctoral degrees at Oklahoma State University and was a visiting scholar at the UNC Chapel Hill School of Medicine."
   join_link: Join us
   news_title: News Highlights
   news_link: All news
   research_title: Research Directions
   research:
     - title: "Medical Image Analysis"
-      description: "We study MRI reconstruction under low resolution or motion, cortical surface representation, and functional brain network analysis, with an emphasis on fetal and infant neuroimaging and quantitative assessment of brain development."
+      description: "We explore medical vision foundation models and cross-domain generalization to extract reliable structural and functional information across imaging conditions. Our work on fetal brain MRI reconstruction, cortical modeling, and functional brain networks provides a starting point for transferable imaging representations."
       icon: brain
-      keywords: ["Fetal brain MRI","3D reconstruction","Cortical surfaces","Functional connectivity"]
+      keywords: ["Medical vision foundation models","MRI reconstruction","Cortical modeling","Cross-domain generalization"]
     - title: "Time-Series Data Analysis"
-      description: "We use temporal representation learning and path signatures to capture meaningful patterns in ECG, EEG, and human motion sequences for recognition, classification, and prediction."
+      description: "We explore self-supervised pretraining and time-series foundation models for dynamic signals such as ECG, EEG, and human motion. Building on our work in ECG representations and motion sequences, we focus on long-range temporal patterns and robust prediction across populations and settings."
       icon: chart-line
-      keywords: ["ECG and EEG","Motion sequences","Path signatures","Temporal representations"]
+      keywords: ["Time-series foundation models","Physiological signals","Self-supervised learning","Long-range forecasting"]
     - title: "Multimodal Large Models and Agents"
-      description: "We connect images, physiological signals, and text through shared representations and alignment. We explore how large models and agents can assemble and review evidence for medical visual question answering and multi-site MRI processing."
+      description: "Building on alignment across images, text, and physiological signals, we study multimodal medical reasoning and how agents can retrieve, organize, and verify evidence. Our work in medical visual question answering and multi-site MRI processing informs the design of traceable workflows."
       icon: layer-group
-      keywords: ["Cross-modal alignment","Medical VQA","Visual evidence","AI agents"]
+      keywords: ["Cross-modal alignment","Medical reasoning","Evidence traceability","Agent collaboration"]
     - title: "Medical World Models"
-      description: "Building on longitudinal infant neuroimaging, cortical developmental trajectories, and functional connectome prediction, we explore models that represent individual states and their evolution over time as a basis for forecasting and scenario modeling."
+      description: "Building on longitudinal neuroimaging, cortical developmental trajectories, and functional connectome prediction, we explore models of individual health states and how they evolve over time. We focus on state modeling from multiple sources, individualized forecasting, and scenario simulation."
       icon: project-diagram
-      keywords: ["Longitudinal imaging","Developmental trajectories","Functional connectomes","Forecasting"]
+      keywords: ["Longitudinal neuroimaging","State dynamics","Individualized forecasting","Scenario simulation"]
   publication_title: Selected Publications
   publication_link: All publications & patents
   paper_link: Paper details
   source_link: Source
-  accepted_status: "Accepted · Title pending"
-  acceptance_link: "Acceptance announcement"
   recruitment_title: Join Our Lab
   recruitment_lead: We welcome undergraduate, PhD, and postdoctoral applicants on an ongoing basis.
   email_label: Recruitment email

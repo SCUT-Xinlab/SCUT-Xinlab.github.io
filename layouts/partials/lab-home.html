@@ -10,7 +10,6 @@
 {{ $papers = first $pubSettings.content.count $papers.ByDate.Reverse }}
 {{ $profile := site.GetPage "authors/zhang-xin" }}
 {{ $portrait := resources.Get "media/person.png" }}
-{{ $aaai := site.GetPage "post/26-12-01-aaai" }}
 {{ $recruitment := index (where .Params.sections "block" "markdown") 0 }}
 <div class="lab-home" lang="{{ $lang }}">
   <section class="lab-hero" aria-labelledby="lab-name">
@@ -18,11 +17,9 @@
       <div class="lab-hero-intro">
         <div class="lab-institution">{{ $copy.institution }}</div>
         <h1 id="lab-name">{{ if eq $lang "zh" }}<span>智能模型与</span><span>视觉计算实验室</span>{{ else }}{{ $copy.name }}{{ end }}</h1>
-        <p class="lab-hero-subtitle">{{ $copy.subtitle }}</p>
         <p class="lab-intro">{{ $copy.introduction }}</p>
         <div class="lab-actions">
-          <a class="lab-button lab-button-primary" href="{{ $profile.RelPermalink }}">{{ $copy.profile_link }} <span aria-hidden="true">→</span></a>
-          <a class="lab-button lab-button-secondary" href="#join">{{ $copy.join_link }}</a>
+          <a class="lab-button lab-button-primary" href="#join">{{ $copy.join_link }}</a>
         </div>
       </div>
       <aside class="lab-director-card" aria-label="{{ $copy.director_label }}">
@@ -30,11 +27,12 @@
           {{ with $portrait }}{{ $thumb := .Fill "224x224 Top webp" }}<img src="{{ $thumb.RelPermalink }}" alt="{{ $copy.director_name }}" width="112" height="112">{{ end }}
           <div>
             <div class="lab-small-label">{{ $copy.director_label }}</div>
-            <h2><a href="{{ $profile.RelPermalink }}">{{ $copy.director_name }}</a></h2>
+            <h2>{{ $copy.director_name }}</h2>
             <p class="lab-director-role">{{ $copy.director_role }}</p>
           </div>
         </div>
         <p class="lab-director-bio">{{ $copy.director_bio }}</p>
+        <a class="lab-director-link" href="{{ $profile.RelPermalink }}">{{ $copy.profile_link }} <span aria-hidden="true">→</span></a>
       </aside>
     </div>
   </section>
@@ -84,20 +82,6 @@
         <a class="lab-text-link" href="{{ "publication/" | relLangURL }}">{{ $copy.publication_link }} <span aria-hidden="true">→</span></a>
       </div>
       <div class="lab-publication-grid">
-        {{ with $aaai }}
-          <article class="lab-paper-card">
-            <div class="lab-paper-meta">
-              <span class="lab-paper-venue">AAAI</span>
-              <span class="lab-paper-year">2027</span>
-            </div>
-            <span class="lab-paper-rank lab-rank-conference">CCF-A</span>
-            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-            <p class="lab-paper-authors">{{ $copy.accepted_status }}</p>
-            <div class="lab-paper-links">
-              <a href="{{ .RelPermalink }}">{{ $copy.acceptance_link }} <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-        {{ end }}
         {{ range $papers }}
           {{ $key := path.Base .File.Dir }}
           {{ $venue := index site.Data.lab_home.venues $key }}
